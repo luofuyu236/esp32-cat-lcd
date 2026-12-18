@@ -1,0 +1,7 @@
+## ESP-IDF 组件依赖声明
+## 运行时 idf.py reconfigure / build 会自动从官方组件仓库下载到 managed_components/
+dependencies:
+  idf: ">=5.0"
+  espressif/esp_lcd_ili9341: "^2.0.0"
+  # XPT2046 触摸驱动发布在 atanisoft 命名空间下（ESP-IDF 官方示例即如此引用）
+  atanisoft/esp_lcd_touch_xpt2046: "1.0.6"
